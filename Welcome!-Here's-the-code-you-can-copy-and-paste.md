@@ -1,4 +1,5 @@
-`#include <Adafruit_NeoPixel.h>
+```
+#include <Adafruit_NeoPixel.h>
 
 #define PIN 4               // Data pin for the LEDs
 #define NUM_LEDS 2          // Number of LEDs
@@ -108,4 +109,5 @@ uint32_t Wheel(byte WheelPos) {
     WheelPos -= 170;
     return strip.Color(WheelPos * 3, 255 - WheelPos * 3, 0);
   }
-}`
+}
+```
